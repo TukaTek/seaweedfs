@@ -1,4 +1,12 @@
-# SeaweedFS
+# CortexAI Storage
+
+TukaTek-branded distribution of SeaweedFS for CortexAI platform object storage, filer, and S3-compatible storage services.
+
+This fork preserves upstream SeaweedFS licensing and attribution while branding operator-facing dashboards and repository metadata for CortexAI.
+
+## Upstream
+
+This project is based on [SeaweedFS](https://github.com/seaweedfs/seaweedfs), an Apache-licensed distributed storage system.
 
 
 [![Slack](https://img.shields.io/badge/slack-purple)](https://join.slack.com/t/seaweedfs/shared_invite/enQtMzI4MTMwMjU2MzA3LTEyYzZmZWYzOGQ3MDJlZWMzYmI0OTE4OTJiZjJjODBmMzUxNmYwODg0YjY3MTNlMjBmZDQ1NzQ5NDJhZWI2ZmY)
